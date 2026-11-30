@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T21:35:25Z",
-  "record_count": 4666,
+  "generated_at": "2026-11-30T22:45:41Z",
+  "record_count": 4670,
   "records": [
     {
       "archive": {
@@ -31967,7 +31967,8 @@
       ],
       "font_metadata": {
         "copyright": [
-          "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/font)"
+          "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)",
+          "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)"
         ],
         "metadata_path": "ofl/calsans/METADATA.pb",
         "subsets": [
@@ -31991,7 +31992,7 @@
         "version": "1.1"
       },
       "review": {
-        "last_checked": "2026-09-12T09:45:23Z",
+        "last_checked": "2026-11-30T22:43:53Z",
         "license_verified": true,
         "metadata_verified": true,
         "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
@@ -32005,7 +32006,9 @@
         "external_id": "ofl/calsans",
         "provider": "Google Fonts"
       },
-      "styles": [],
+      "styles": [
+        "variable"
+      ],
       "tags": [
         "font",
         "latin",
@@ -32022,12 +32025,13 @@
         "audio_sample_rate": null,
         "collision": null,
         "font_files": [
-          "CalSans-Regular.ttf"
+          "CalSans[GEOM,SHRP,YTAS,opsz,wght].ttf",
+          "CalSans-Italic[GEOM,SHRP,YTAS,opsz,wght].ttf"
         ],
         "font_formats": [
           "ttf"
         ],
-        "font_variable": false,
+        "font_variable": true,
         "formats": [
           "ttf"
         ],
@@ -32041,6 +32045,108 @@
         "SANS_SERIF"
       ],
       "title": "Cal Sans"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
+          "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)",
+          "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)"
+        ],
+        "metadata_path": "ofl/calsanstextui/METADATA.pb",
+        "subsets": [
+          "latin",
+          "latin-ext",
+          "menu",
+          "vietnamese"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-4493C189A4F5BB59",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-11-30T22:43:53Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-11-30T22:43:53Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/calsanstextui",
+        "author": "Mark Davis, Cal.com Inc.",
+        "download_url": null,
+        "external_id": "ofl/calsanstextui",
+        "provider": "Google Fonts"
+      },
+      "styles": [
+        "variable"
+      ],
+      "tags": [
+        "font",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "typography",
+        "vietnamese"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "CalSansTextUI[wght].ttf",
+          "CalSansTextUI-Italic[wght].ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": true,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Cal Sans Text UI"
     },
     {
       "archive": {
@@ -39381,7 +39487,7 @@
       ],
       "font_metadata": {
         "copyright": [
-          "Copyright 2019 The Commissioner Project Authors (github.com/kosbarts/Commissioner)"
+          "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)"
         ],
         "metadata_path": "ofl/commissioner/METADATA.pb",
         "subsets": [
@@ -39408,7 +39514,7 @@
         "version": "1.1"
       },
       "review": {
-        "last_checked": "2026-09-12T09:45:23Z",
+        "last_checked": "2026-11-30T22:43:53Z",
         "license_verified": true,
         "metadata_verified": true,
         "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
@@ -232800,6 +232906,122 @@
         "2_5d",
         "3d"
       ],
+      "id": "ARC-ASSET-POLYHAVEN-B0B9306B4A181991",
+      "license": {
+        "ai_training_allowed": true,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modification": true,
+        "name": "CC0-1.0",
+        "notes": "Asset license is CC0. Live API usage has separate service attribution/User-Agent terms.",
+        "redistribution_allowed": true,
+        "share_alike": false,
+        "version": "1.0"
+      },
+      "review": {
+        "last_checked": "2026-11-30T22:43:50Z",
+        "license_verified": true,
+        "metadata_verified": false,
+        "notes": "Imported from Poly Haven public API metadata."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-11-30T22:43:50Z",
+        "asset_url": "https://polyhaven.com/a/bellapais_abbey_cloister",
+        "author": "processing, photography",
+        "download_url": null,
+        "external_id": "bellapais_abbey_cloister",
+        "provider": "Poly Haven"
+      },
+      "styles": [],
+      "tags": [
+        "gothic",
+        "historical",
+        "cloister",
+        "medieval",
+        "abbey",
+        "pointed arches",
+        "limestone masonry",
+        "arcaded corridor",
+        "weathered stone"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_formats": [],
+        "formats": [],
+        "lods": null,
+        "pbr": false,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "indoor",
+        "urban",
+        "natural light",
+        "medium contrast",
+        "morning-afternoon"
+      ],
+      "title": "Bellapais Abbey Cloister"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "hdri",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "compatibility_evidence": {
+        "android": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "godot": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unity": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unreal": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "web": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        }
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
       "id": "ARC-ASSET-POLYHAVEN-264DFD478EE29187",
       "license": {
         "ai_training_allowed": true,
@@ -423139,6 +423361,121 @@
         "2_5d",
         "3d"
       ],
+      "id": "ARC-ASSET-POLYHAVEN-CF9934C8E99F31AF",
+      "license": {
+        "ai_training_allowed": true,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modification": true,
+        "name": "CC0-1.0",
+        "notes": "Asset license is CC0. Live API usage has separate service attribution/User-Agent terms.",
+        "redistribution_allowed": true,
+        "share_alike": false,
+        "version": "1.0"
+      },
+      "review": {
+        "last_checked": "2026-11-30T22:43:50Z",
+        "license_verified": true,
+        "metadata_verified": false,
+        "notes": "Imported from Poly Haven public API metadata."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-11-30T22:43:50Z",
+        "asset_url": "https://polyhaven.com/a/dashed_anti_skid_tiles",
+        "author": "All",
+        "download_url": null,
+        "external_id": "dashed_anti_skid_tiles",
+        "provider": "Poly Haven"
+      },
+      "styles": [],
+      "tags": [
+        "square",
+        "floor",
+        "antislip",
+        "rubber",
+        "slipresistant",
+        "antiskid",
+        "durable",
+        "gym floor",
+        "gym",
+        "dashed pattern",
+        "raised dashes"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_formats": [],
+        "formats": [],
+        "lods": null,
+        "pbr": true,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "floor",
+        "man made"
+      ],
+      "title": "Dashed Anti Skid Tiles"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "texture",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "compatibility_evidence": {
+        "android": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "godot": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unity": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unreal": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "web": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        }
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
       "id": "ARC-ASSET-POLYHAVEN-DB5F2F347CB63DEB",
       "license": {
         "ai_training_allowed": true,
@@ -485853,6 +486190,118 @@
         "woven"
       ],
       "title": "Tatami Mat"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "texture",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "compatibility_evidence": {
+        "android": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "godot": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unity": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unreal": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "web": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        }
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "id": "ARC-ASSET-POLYHAVEN-44A65E5A6877723B",
+      "license": {
+        "ai_training_allowed": true,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modification": true,
+        "name": "CC0-1.0",
+        "notes": "Asset license is CC0. Live API usage has separate service attribution/User-Agent terms.",
+        "redistribution_allowed": true,
+        "share_alike": false,
+        "version": "1.0"
+      },
+      "review": {
+        "last_checked": "2026-11-30T22:43:50Z",
+        "license_verified": true,
+        "metadata_verified": false,
+        "notes": "Imported from Poly Haven public API metadata."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-11-30T22:43:50Z",
+        "asset_url": "https://polyhaven.com/a/tatami_mat_borderless",
+        "author": "All",
+        "download_url": null,
+        "external_id": "tatami_mat_borderless",
+        "provider": "Poly Haven"
+      },
+      "styles": [],
+      "tags": [
+        "cultural",
+        "floor",
+        "japanese",
+        "mat",
+        "padding",
+        "tatami",
+        "traditional",
+        "woven"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_formats": [],
+        "formats": [],
+        "lods": null,
+        "pbr": true,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "woven",
+        "floor"
+      ],
+      "title": "Tatami Mat Borderless"
     },
     {
       "archive": {

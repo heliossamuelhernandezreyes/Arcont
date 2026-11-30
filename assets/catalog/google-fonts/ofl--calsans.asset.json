@@ -21,7 +21,8 @@
   ],
   "font_metadata": {
     "copyright": [
-      "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/font)"
+      "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)",
+      "Copyright 2021 The Cal Sans Project Authors (https://github.com/calcom/sans)"
     ],
     "metadata_path": "ofl/calsans/METADATA.pb",
     "subsets": [
@@ -45,7 +46,7 @@
     "version": "1.1"
   },
   "review": {
-    "last_checked": "2026-09-12T09:45:23Z",
+    "last_checked": "2026-11-30T22:43:53Z",
     "license_verified": true,
     "metadata_verified": true,
     "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
@@ -59,7 +60,9 @@
     "external_id": "ofl/calsans",
     "provider": "Google Fonts"
   },
-  "styles": [],
+  "styles": [
+    "variable"
+  ],
   "tags": [
     "font",
     "latin",
@@ -76,12 +79,13 @@
     "audio_sample_rate": null,
     "collision": null,
     "font_files": [
-      "CalSans-Regular.ttf"
+      "CalSans[GEOM,SHRP,YTAS,opsz,wght].ttf",
+      "CalSans-Italic[GEOM,SHRP,YTAS,opsz,wght].ttf"
     ],
     "font_formats": [
       "ttf"
     ],
-    "font_variable": false,
+    "font_variable": true,
     "formats": [
       "ttf"
     ],
