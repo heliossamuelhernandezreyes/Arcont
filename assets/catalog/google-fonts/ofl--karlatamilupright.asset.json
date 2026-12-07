@@ -26,6 +26,7 @@
     ],
     "metadata_path": "ofl/karlatamilupright/METADATA.pb",
     "subsets": [
+      "menu",
       "tamil"
     ]
   },
@@ -43,7 +44,7 @@
     "version": "1.1"
   },
   "review": {
-    "last_checked": "2026-09-12T09:45:24Z",
+    "last_checked": "2026-12-07T23:03:27Z",
     "license_verified": true,
     "metadata_verified": true,
     "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
@@ -60,6 +61,7 @@
   "styles": [],
   "tags": [
     "font",
+    "menu",
     "ofl",
     "tamil",
     "typography"

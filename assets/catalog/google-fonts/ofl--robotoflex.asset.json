@@ -48,7 +48,7 @@
     "version": "1.1"
   },
   "review": {
-    "last_checked": "2026-09-12T09:45:28Z",
+    "last_checked": "2026-12-07T23:03:30Z",
     "license_verified": true,
     "metadata_verified": true,
     "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
@@ -84,7 +84,7 @@
     "audio_sample_rate": null,
     "collision": null,
     "font_files": [
-      "RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf"
+      "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf"
     ],
     "font_formats": [
       "ttf"
