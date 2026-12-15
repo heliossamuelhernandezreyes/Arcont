@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:05:04Z",
-  "record_count": 4673,
+  "generated_at": "2026-12-15T06:53:53Z",
+  "record_count": 4682,
   "records": [
     {
       "archive": {
@@ -63735,6 +63735,414 @@
       ],
       "font_metadata": {
         "copyright": [
+          "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-gurage)",
+          "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-gurage)"
+        ],
+        "metadata_path": "ofl/googlesansgurage/METADATA.pb",
+        "subsets": [
+          "ethiopic",
+          "latin",
+          "latin-ext",
+          "menu"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-B0D1CA841EB75C4F",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:10Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:10Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/googlesansgurage",
+        "author": "Google",
+        "download_url": null,
+        "external_id": "ofl/googlesansgurage",
+        "provider": "Google Fonts"
+      },
+      "styles": [
+        "variable"
+      ],
+      "tags": [
+        "ethiopic",
+        "font",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "typography"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "GoogleSansGurage[opsz,wght].ttf",
+          "GoogleSansGurage-Italic[opsz,wght].ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": true,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Google Sans Gurage"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
+          "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-khmer-loopless)",
+          "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-khmer-loopless)"
+        ],
+        "metadata_path": "ofl/googlesanskhmerloopless/METADATA.pb",
+        "subsets": [
+          "khmer",
+          "latin",
+          "latin-ext",
+          "menu"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-D5CAE3C88BE73A45",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:10Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:10Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/googlesanskhmerloopless",
+        "author": "Google",
+        "download_url": null,
+        "external_id": "ofl/googlesanskhmerloopless",
+        "provider": "Google Fonts"
+      },
+      "styles": [
+        "variable"
+      ],
+      "tags": [
+        "font",
+        "khmer",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "typography"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "GoogleSansKhmerLoopless[opsz,wght].ttf",
+          "GoogleSansKhmerLoopless-Italic[opsz,wght].ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": true,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Google Sans Khmer Loopless"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
+          "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-lao-loopless)",
+          "Copyright 2026 The Google Sans Project Authors (github.com/googlefonts/googlesans-lao-loopless)"
+        ],
+        "metadata_path": "ofl/googlesanslaoloopless/METADATA.pb",
+        "subsets": [
+          "lao",
+          "latin",
+          "latin-ext",
+          "menu"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-B127D71761000790",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:10Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:10Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/googlesanslaoloopless",
+        "author": "Google",
+        "download_url": null,
+        "external_id": "ofl/googlesanslaoloopless",
+        "provider": "Google Fonts"
+      },
+      "styles": [
+        "variable"
+      ],
+      "tags": [
+        "font",
+        "lao",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "typography"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "GoogleSansLaoLoopless[opsz,wght].ttf",
+          "GoogleSansLaoLoopless-Italic[opsz,wght].ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": true,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Google Sans Lao Loopless"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
+          "Copyright 2026 The Google Sans Project Authors (https://github.com/googlefonts/googlesans-thai-loopless)",
+          "Copyright 2026 The Google Sans Project Authors (https://github.com/googlefonts/googlesans-thai-loopless)"
+        ],
+        "metadata_path": "ofl/googlesansthailoopless/METADATA.pb",
+        "subsets": [
+          "latin",
+          "latin-ext",
+          "menu",
+          "thai"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-AB190E34FF8BE551",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:10Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:10Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless",
+        "author": "Google",
+        "download_url": null,
+        "external_id": "ofl/googlesansthailoopless",
+        "provider": "Google Fonts"
+      },
+      "styles": [
+        "variable"
+      ],
+      "tags": [
+        "font",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "thai",
+        "typography"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "GoogleSansThaiLoopless[opsz,wght].ttf",
+          "GoogleSansThaiLoopless-Italic[opsz,wght].ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": true,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Google Sans Thai Loopless"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
           "Copyright (c) 2011, Gustavo Dipre (gbrenda1987@gmail.com), with Reserved Font Name \"Gorditas\".",
           "Copyright (c) 2011, Gustavo Dipre (gbrenda1987@gmail.com), with Reserved Font Name \"Gorditas\"."
         ],
@@ -101889,6 +102297,102 @@
         "SANS_SERIF"
       ],
       "title": "Metrophobic"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
+          "Copyright 2026 The Metropolitan Line Project Authors (https://github.com/googlefonts/metropolitan-line)"
+        ],
+        "metadata_path": "ofl/metropolitanline/METADATA.pb",
+        "subsets": [
+          "latin",
+          "latin-ext",
+          "menu"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-202EEEA58796B840",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:10Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:10Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/metropolitanline",
+        "author": "Cyreal, Alexei Vanyashin, Michael Voronin",
+        "download_url": null,
+        "external_id": "ofl/metropolitanline",
+        "provider": "Google Fonts"
+      },
+      "styles": [],
+      "tags": [
+        "font",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "typography"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "MetropolitanLine-Regular.ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": false,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Metropolitan Line"
     },
     {
       "archive": {
@@ -178146,6 +178650,106 @@
       ],
       "font_metadata": {
         "copyright": [
+          "Copyright 2014 The Sistype Project Authors (https://github.com/googlefonts/sistype)",
+          "Copyright 2014 The Sistype Project Authors (https://github.com/googlefonts/sistype)",
+          "Copyright 2014 The Sistype Project Authors (https://github.com/googlefonts/sistype)"
+        ],
+        "metadata_path": "ofl/sistype/METADATA.pb",
+        "subsets": [
+          "latin",
+          "latin-ext",
+          "menu"
+        ]
+      },
+      "id": "ARC-ASSET-GOOGLEFONTS-31A146798ADC4B48",
+      "license": {
+        "ai_training_allowed": null,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://openfontlicense.org/",
+        "modification": true,
+        "name": "OFL-1.1",
+        "notes": "SIL Open Font License. Redistribution/modification must preserve the applicable copyright/license terms; Reserved Font Names may apply per family.",
+        "redistribution_allowed": true,
+        "share_alike": true,
+        "version": "1.1"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:12Z",
+        "license_verified": true,
+        "metadata_verified": true,
+        "notes": "Metadata parsed from the official google/fonts METADATA.pb. Family directory license class is preserved; family copyright metadata should be retained for redistribution."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:12Z",
+        "asset_url": "https://github.com/google/fonts/tree/main/ofl/sistype",
+        "author": "Florencia Sisti",
+        "download_url": null,
+        "external_id": "ofl/sistype",
+        "provider": "Google Fonts"
+      },
+      "styles": [],
+      "tags": [
+        "font",
+        "latin",
+        "latin-ext",
+        "menu",
+        "ofl",
+        "typography"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_files": [
+          "Sistype-Regular.ttf",
+          "Sistype-Italic.ttf",
+          "Sistype-Bold.ttf"
+        ],
+        "font_formats": [
+          "ttf"
+        ],
+        "font_variable": false,
+        "formats": [
+          "ttf"
+        ],
+        "lods": null,
+        "pbr": null,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "SANS_SERIF"
+      ],
+      "title": "Sistype"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "font",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "font_metadata": {
+        "copyright": [
           "Copyright (c) 2014, Neelakash Kshetrimayum (github.com/Neelakash/sitara). Copyright 2013, Google Corporation.",
           "Copyright (c) 2014, Neelakash Kshetrimayum (github.com/Neelakash/sitara). Copyright 2013, Google Corporation.",
           "Copyright (c) 2014, Neelakash Kshetrimayum (github.com/Neelakash/sitara). Copyright 2013, Google Corporation.",
@@ -242315,6 +242919,121 @@
         "2_5d",
         "3d"
       ],
+      "id": "ARC-ASSET-POLYHAVEN-8F8F14E2E10CE5CE",
+      "license": {
+        "ai_training_allowed": true,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modification": true,
+        "name": "CC0-1.0",
+        "notes": "Asset license is CC0. Live API usage has separate service attribution/User-Agent terms.",
+        "redistribution_allowed": true,
+        "share_alike": false,
+        "version": "1.0"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:07Z",
+        "license_verified": true,
+        "metadata_verified": false,
+        "notes": "Imported from Poly Haven public API metadata."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:07Z",
+        "asset_url": "https://polyhaven.com/a/church_museum_table",
+        "author": "processing, photography",
+        "download_url": null,
+        "external_id": "church_museum_table",
+        "provider": "Poly Haven"
+      },
+      "styles": [],
+      "tags": [
+        "stained glass",
+        "wooden ceiling",
+        "vaulted ceiling",
+        "church",
+        "wooden table",
+        "rose window",
+        "chair",
+        "table"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_formats": [],
+        "formats": [],
+        "lods": null,
+        "pbr": false,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "indoor",
+        "urban",
+        "natural light",
+        "high contrast",
+        "morning-afternoon"
+      ],
+      "title": "Church Museum Table"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "hdri",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "compatibility_evidence": {
+        "android": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "godot": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unity": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unreal": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "web": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        }
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
       "id": "ARC-ASSET-POLYHAVEN-AA685C715108E647",
       "license": {
         "ai_training_allowed": true,
@@ -271709,6 +272428,122 @@
         "natural light"
       ],
       "title": "Konzerthaus"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "hdri",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "compatibility_evidence": {
+        "android": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "godot": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unity": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unreal": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "web": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        }
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "id": "ARC-ASSET-POLYHAVEN-F708EFD740F0D1B0",
+      "license": {
+        "ai_training_allowed": true,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modification": true,
+        "name": "CC0-1.0",
+        "notes": "Asset license is CC0. Live API usage has separate service attribution/User-Agent terms.",
+        "redistribution_allowed": true,
+        "share_alike": false,
+        "version": "1.0"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:07Z",
+        "license_verified": true,
+        "metadata_verified": false,
+        "notes": "Imported from Poly Haven public API metadata."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:07Z",
+        "asset_url": "https://polyhaven.com/a/kourion_stadium",
+        "author": "processing, photography",
+        "download_url": null,
+        "external_id": "kourion_stadium",
+        "provider": "Poly Haven"
+      },
+      "styles": [],
+      "tags": [
+        "sun",
+        "field",
+        "ancient stadium",
+        "golden hour",
+        "low sun",
+        "arid landscape",
+        "archaeological site"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_formats": [],
+        "formats": [],
+        "lods": null,
+        "pbr": false,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "outdoor",
+        "nature",
+        "natural light",
+        "medium contrast",
+        "clear",
+        "skies",
+        "sunrise-sunset"
+      ],
+      "title": "Kourion Stadium"
     },
     {
       "archive": {
@@ -483616,6 +484451,125 @@
         "rock"
       ],
       "title": "Stacked Stone Wall"
+    },
+    {
+      "archive": {
+        "local_path": null,
+        "mirrored_in_arcont": false,
+        "sha256": null,
+        "size_bytes": null
+      },
+      "asset_type": "texture",
+      "compatibility": {
+        "android": true,
+        "godot": true,
+        "unity": true,
+        "unreal": true,
+        "web": true
+      },
+      "compatibility_evidence": {
+        "android": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "godot": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unity": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "unreal": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        },
+        "web": {
+          "basis": "provider metadata plus ARCONT format/platform mapping; not runtime tested",
+          "evidence_ref": null,
+          "level": "inferred",
+          "tested_at": null
+        }
+      },
+      "dimensions": [
+        "shared",
+        "2d",
+        "2_5d",
+        "3d"
+      ],
+      "id": "ARC-ASSET-POLYHAVEN-153F72408BD502D4",
+      "license": {
+        "ai_training_allowed": true,
+        "attribution_required": false,
+        "commercial_use": true,
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modification": true,
+        "name": "CC0-1.0",
+        "notes": "Asset license is CC0. Live API usage has separate service attribution/User-Agent terms.",
+        "redistribution_allowed": true,
+        "share_alike": false,
+        "version": "1.0"
+      },
+      "review": {
+        "last_checked": "2026-12-15T06:51:07Z",
+        "license_verified": true,
+        "metadata_verified": false,
+        "notes": "Imported from Poly Haven public API metadata."
+      },
+      "schema_version": 1,
+      "source": {
+        "acquired_at": "2026-12-15T06:51:07Z",
+        "asset_url": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+        "author": "All",
+        "download_url": null,
+        "external_id": "stadium_limestone_gravel_floor",
+        "provider": "Poly Haven"
+      },
+      "styles": [],
+      "tags": [
+        "gravel",
+        "stones",
+        "rough",
+        "gravelly",
+        "uneven",
+        "stony",
+        "limestone",
+        "crushed stone",
+        "rocks",
+        "dirt",
+        "rock",
+        "gravelly ground",
+        "scattered rocks"
+      ],
+      "technical": {
+        "animated": null,
+        "animation_count": null,
+        "audio_channels": null,
+        "audio_sample_rate": null,
+        "collision": null,
+        "font_formats": [],
+        "formats": [],
+        "lods": null,
+        "pbr": true,
+        "rigged": null,
+        "texture_resolution": null,
+        "triangle_count": null
+      },
+      "themes": [
+        "outdoor",
+        "floor",
+        "natural",
+        "dirty"
+      ],
+      "title": "Stadium Limestone Gravel Floor"
     },
     {
       "archive": {
